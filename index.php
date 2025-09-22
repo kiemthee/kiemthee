@@ -40,16 +40,16 @@
     <script type='text/javascript' src='/js/jquery.fancybox.min.js'></script>
     <script type='text/javascript' src='/js/lazyload.min.js'></script>
     <script type='text/javascript' src='/js/scripts.js'></script>
-<body class="post-template-default single single-post postid-1039 single-format-standard">
     <style type="text/css">
         body.fixed-bar .header {
             padding-top: 275px;
         }
     </style>
-  <script type="text/javascript">
-  var is_home = false;
-  </script>
+    <script type="text/javascript">
+        var is_home = false;
+    </script>
 </head>
+<body class="post-template-default single single-post postid-1039 single-format-standard">
     <div class="header">
         <div class="h_top">
             <div class="container">
